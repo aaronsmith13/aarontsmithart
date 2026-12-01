@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>contact — AARON SMITH ART</title>
+<meta name="description" content="Contact Aaron Smith, 3D artist.">
+<meta property="og:site_name" content="AARON SMITH ART">
+<meta property="og:title" content="contact — AARON SMITH ART">
+<meta property="og:type" content="website">
+<link rel="icon" href="../images/AARONSMITH-750.webp" type="image/webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@300;400;500;700;900&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header id="header">
+  <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <a id="logo" href="../"><img src="../images/AARONSMITH-750.webp" width="200" height="200" alt="AARON SMITH ART"></a>
+  <nav id="nav" aria-label="Main">
+    <ul>
+      <li><a href="../">3D Design</a></li>
+      <li><a href="../hangar-bay/">Hangar Bay</a></li>
+      <li><a href="../corner-store/">Corner Store</a></li>
+      <li><a href="../about/">about</a></li>
+      <li><a href="../contact/" aria-current="page">contact</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+<div class="contact">
+<form id="contact-form" data-to="aaron.telvious@gmail.com">
+  <fieldset>
+    <legend>Name</legend>
+    <label>First Name <small>(required)</small><input type="text" name="first" autocomplete="given-name" required></label>
+    <label>Last Name <small>(required)</small><input type="text" name="last" autocomplete="family-name" required></label>
+  </fieldset>
+  <label>Email Address <small>(required)</small><input type="email" name="email" autocomplete="email" required></label>
+  <label>Subject <small>(required)</small><input type="text" name="subject" required></label>
+  <label>Message <small>(required)</small><textarea name="message" required></textarea></label>
+  <button type="submit">Submit</button>
+  <p class="status" role="status"></p>
+</form>
+<div class="text">
+  <h3>Artist</h3>
+  <p><strong>Aaron Smith</strong><br><a href="mailto:aaron.telvious@gmail.com">aaron.telvious@gmail.com</a></p>
+</div>
+</div>
+</main>
+<script src="../site.js"></script>
+</body>
+</html>
